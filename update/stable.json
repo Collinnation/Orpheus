@@ -1,34 +1,34 @@
 {
   "artifacts": {
     "linux-deb": {
-      "url": "https://github.com/Collinnation/orpheus/releases/tag/v0.4.0"
+      "url": "https://github.com/Collinnation/Orpheus/releases/tag/v0.4.0"
     },
     "linux-flatpak": {
-      "url": "https://github.com/Collinnation/orpheus/releases/tag/v0.4.0"
+      "url": "https://github.com/Collinnation/Orpheus/releases/tag/v0.4.0"
     },
     "linux-pacman": {
-      "url": "https://github.com/Collinnation/orpheus/releases/tag/v0.4.0"
+      "url": "https://github.com/Collinnation/Orpheus/releases/tag/v0.4.0"
     },
     "linux-source": {
-      "url": "https://github.com/Collinnation/orpheus/releases/tag/v0.4.0"
+      "url": "https://github.com/Collinnation/Orpheus/releases/tag/v0.4.0"
     },
     "source-tarball": {
-      "sha256": "f7e932fe651d3e22db47176ac18df99b067dea0c7dfc5bf9dfbcdd678d6c857f",
-      "sig": "8s2py0sTGwhLHSgNNvReY+u+HUMwny2cL0bKVOJlsMlwuDxpWJV069ao5pQXv2ullzdRYFPQd64ipI76kLqNBA==",
-      "size": 5379065,
-      "url": "https://github.com/Collinnation/orpheus/releases/download/v0.4.0/orpheus-0.4.0-source.tar.gz"
+      "sha256": "66f9b412ac13550e4cb938d587a8a36ef526a9ef5ce857c3860989500616ac80",
+      "sig": "E5vS8RJZdHmYSb48mqgBIRRhZptBiBW8a1empD/DpGHX2fhD0MkK8KRyNPL8iCgKgr5Ifyog9YYTddOTK42lBQ==",
+      "size": 5379085,
+      "url": "https://github.com/Collinnation/Orpheus/releases/download/v0.4.0/orpheus-0.4.0-source.tar.gz"
     },
     "windows-x64": {
-      "sha256": "5101ec0aa04eaebb83ea939a516cf0fc9c3213ac65da01b3494d704323e81f62",
-      "sig": "EcfH4EzChECXRlzohPB8AnyzP7gN3QA+czlBVbelk3w+Rdnc5/Gu1x9fyKKCfte+dosJAyU2TfA4pS35TOT/Dg==",
-      "size": 73153373,
-      "url": "https://github.com/Collinnation/orpheus/releases/download/v0.4.0/Orpheus-Setup-0.4.0-x64.exe"
+      "sha256": "53092ff69eb6f689f9ca99d87b8c310c2237a39fcc3d653eda429c30982a7981",
+      "sig": "UW6vlUxT5PC0R7NCy7drS+O6j6Q01sjR+LhQ6QwARL1xYotusbwgn2NERc4UEaGukthrDyf6MSp0hQ0TiPgnDw==",
+      "size": 73147564,
+      "url": "https://github.com/Collinnation/Orpheus/releases/download/v0.4.0/Orpheus-Setup-0.4.0-x64.exe"
     }
   },
   "channel": "stable",
   "notes": "Updates, and installs for friends.",
-  "published": "2026-11-28T10:29:37Z",
+  "published": "2026-11-28T19:46:31Z",
   "schema": 1,
-  "signature": "11k6TI541GMPKqsHTDx7ZpadGegVDPhSu9CkI1ELTWzmZ2WDh/0zlNlixQRsp6tRL9DqAtLvxVeSkGonmetxCg==",
+  "signature": "N0Mj6TZqM/ZFmw8pjkkIXaWKEAEWYhc6cuNDHe5Duj197S4mviLcuJ0QXnj+vnQDSP08bYvIc8juLsO2Kw03CA==",
   "version": "0.4.0"
 }
