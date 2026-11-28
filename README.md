@@ -9,10 +9,11 @@ scan your whole library and line up what needs fixing.
 
 ![Orpheus welcome screen](screenshots/welcome.png)
 ![Review before anything is written](screenshots/review.png)
+![Signed updates, checked against this page](screenshots/updates.png)
 
 ## Download
 
-Go to the **[latest release](https://github.com/Collinnation/orpheus/releases/latest)**.
+Go to the **[latest release](https://github.com/Collinnation/Orpheus/releases/latest)**.
 
 | You use | Download | Then |
 |---|---|---|
@@ -27,21 +28,21 @@ Not sure? Use the Flatpak (Linux) or the Windows installer.
 <details><summary>Arch repository (signed)</summary>
 
 ```bash
-curl -fsSL https://collinnation.github.io/orpheus/orpheus.gpg | sudo pacman-key --add -
-sudo pacman-key --lsign-key "$(curl -fsSL https://collinnation.github.io/orpheus/FINGERPRINT)"
-printf '\n[orpheus]\nServer = https://collinnation.github.io/orpheus/arch/$arch\n' | sudo tee -a /etc/pacman.conf
+curl -fsSL https://collinnation.github.io/Orpheus/orpheus.gpg | sudo pacman-key --add -
+sudo pacman-key --lsign-key "$(curl -fsSL https://collinnation.github.io/Orpheus/FINGERPRINT)"
+printf '\n[orpheus]\nServer = https://collinnation.github.io/Orpheus/arch/$arch\n' | sudo tee -a /etc/pacman.conf
 sudo pacman -Syu orpheus
 ```
 
 The repository holds Orpheus and a build of `rsgain` (ReplayGain). The signing key's fingerprint is in `FINGERPRINT`
-at <https://collinnation.github.io/orpheus/FINGERPRINT>; compare it with the one in the Release notes before trusting it.
+at <https://collinnation.github.io/Orpheus/FINGERPRINT>; compare it with the one in the Release notes before trusting it.
 </details>
 
 <details><summary>Debian / Ubuntu on the command line</summary>
 
 ```bash
-sudo curl -fsSL https://collinnation.github.io/orpheus/apt/orpheus-archive-keyring.gpg -o /usr/share/keyrings/orpheus-archive-keyring.gpg
-printf 'Types: deb\nURIs: https://collinnation.github.io/orpheus/apt\nSuites: stable\nComponents: main\nSigned-By: /usr/share/keyrings/orpheus-archive-keyring.gpg\n' | sudo tee /etc/apt/sources.list.d/orpheus.sources
+sudo curl -fsSL https://collinnation.github.io/Orpheus/apt/orpheus-archive-keyring.gpg -o /usr/share/keyrings/orpheus-archive-keyring.gpg
+printf 'Types: deb\nURIs: https://collinnation.github.io/Orpheus/apt\nSuites: stable\nComponents: main\nSigned-By: /usr/share/keyrings/orpheus-archive-keyring.gpg\n' | sudo tee /etc/apt/sources.list.d/orpheus.sources
 sudo apt update && sudo apt install orpheus
 ```
 </details>
@@ -95,7 +96,7 @@ If your antivirus complains, check that the file name and the size on the Releas
 
 ## How updates work
 
-* Orpheus looks at one small file, <https://collinnation.github.io/orpheus/update/stable.json>, when it starts
+* Orpheus looks at one small file, <https://collinnation.github.io/Orpheus/update/stable.json>, when it starts
   (*Preferences → Updates*, switch it off any time) and tells you if a newer version exists. It sends nothing
   but `User-Agent: Orpheus/<version>`: no ID, no statistics.
 * That file is **signed** (Ed25519). The matching public keys are built into the app, and Orpheus ignores any

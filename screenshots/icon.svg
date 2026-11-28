@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128">
+  <defs>
+    <linearGradient id="disc" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#9141ac"/>
+      <stop offset="1" stop-color="#613583"/>
+    </linearGradient>
+    <linearGradient id="edge" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#3d3846"/>
+      <stop offset="1" stop-color="#241f31"/>
+    </linearGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#f8e45c"/>
+      <stop offset="1" stop-color="#e5a50a"/>
+    </linearGradient>
+  </defs>
+  <circle cx="64" cy="66" r="56" fill="url(#edge)"/>
+  <circle cx="64" cy="60" r="56" fill="url(#disc)"/>
+  <g fill="none" stroke="#ffffff" stroke-opacity="0.12" stroke-width="1.5">
+    <circle cx="64" cy="60" r="48"/>
+    <circle cx="64" cy="60" r="42"/>
+    <circle cx="64" cy="60" r="36"/>
+  </g>
+  <g fill="none" stroke="url(#gold)" stroke-linecap="round" stroke-linejoin="round">
+    <path stroke-width="6" d="M52 88 C38 78 36 58 43 46 C46 41 44 35 38 32"/>
+    <path stroke-width="6" d="M76 88 C90 78 92 58 85 46 C82 41 84 35 90 32"/>
+    <path stroke-width="5" d="M41 44 H87"/>
+    <path stroke-width="6" d="M50 89 H78"/>
+  </g>
+  <g stroke="#fdf6d8" stroke-width="1.8" stroke-linecap="round">
+    <path d="M56 46 V87"/>
+    <path d="M61.3 46 V87"/>
+    <path d="M66.7 46 V87"/>
+    <path d="M72 46 V87"/>
+  </g>
+</svg>
