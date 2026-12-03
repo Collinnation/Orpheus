@@ -1,34 +1,35 @@
 {
   "artifacts": {
     "linux-deb": {
-      "url": "https://github.com/Collinnation/Orpheus/releases/tag/v0.4.0"
+      "url": "https://github.com/Collinnation/Orpheus/releases/tag/v0.5.0"
     },
     "linux-flatpak": {
-      "url": "https://github.com/Collinnation/Orpheus/releases/tag/v0.4.0"
+      "url": "https://github.com/Collinnation/Orpheus/releases/tag/v0.5.0"
     },
     "linux-pacman": {
-      "url": "https://github.com/Collinnation/Orpheus/releases/tag/v0.4.0"
+      "url": "https://github.com/Collinnation/Orpheus/releases/tag/v0.5.0"
     },
     "linux-source": {
-      "url": "https://github.com/Collinnation/Orpheus/releases/tag/v0.4.0"
+      "url": "https://github.com/Collinnation/Orpheus/releases/tag/v0.5.0"
     },
     "source-tarball": {
-      "sha256": "66f9b412ac13550e4cb938d587a8a36ef526a9ef5ce857c3860989500616ac80",
-      "sig": "E5vS8RJZdHmYSb48mqgBIRRhZptBiBW8a1empD/DpGHX2fhD0MkK8KRyNPL8iCgKgr5Ifyog9YYTddOTK42lBQ==",
-      "size": 5379085,
-      "url": "https://github.com/Collinnation/Orpheus/releases/download/v0.4.0/orpheus-0.4.0-source.tar.gz"
+      "sha256": "fe74cfba539ccfeb894b59e89735c42485da435b48dfe8b362b140cece2d9bd7",
+      "sig": "oPSdpbhzbQmRrSyhkYYBbKnZ6WIlET/OUSMI7jC89POOGXc5H0dLPfNoymfLVpkLl73yTv1lS26igTvGGUWrCA==",
+      "size": 52355252,
+      "url": "https://github.com/Collinnation/Orpheus/releases/download/v0.5.0/orpheus-0.5.0-source.tar.gz"
     },
     "windows-x64": {
-      "sha256": "53092ff69eb6f689f9ca99d87b8c310c2237a39fcc3d653eda429c30982a7981",
-      "sig": "UW6vlUxT5PC0R7NCy7drS+O6j6Q01sjR+LhQ6QwARL1xYotusbwgn2NERc4UEaGukthrDyf6MSp0hQ0TiPgnDw==",
-      "size": 73147564,
-      "url": "https://github.com/Collinnation/Orpheus/releases/download/v0.4.0/Orpheus-Setup-0.4.0-x64.exe"
+      "sha256": "a1a0a167e49770c28fa8213cf43595f2cba000a5f1b2bad4f897c7e7b50a5136",
+      "sig": "ciZ29ghN/oSqW3MOBaPRlt2+pj/9dVV6ZivLK5Dxw53hjP2OFbjNCL/Owy2nR0/MP6oCUf9M0QFvJqu/Hja3Bg==",
+      "size": 49072126,
+      "url": "https://github.com/Collinnation/Orpheus/releases/download/v0.5.0/Orpheus-Setup-0.5.0-x64.exe"
     }
   },
   "channel": "stable",
-  "notes": "Updates, and installs for friends.",
-  "published": "2026-11-28T19:46:31Z",
+  "expires": "2026-12-31T20:59:00Z",
+  "notes": "Rewritten in Rust. Orpheus is now a native app on Linux (GTK 4 and libadwaita) and on Windows (egui): it does the same job, opens faster and uses less memory. Your settings and your saved library scan carry over untouched, and updates still come through the same signed update page.",
+  "published": "2026-12-01T20:59:00Z",
   "schema": 1,
-  "signature": "N0Mj6TZqM/ZFmw8pjkkIXaWKEAEWYhc6cuNDHe5Duj197S4mviLcuJ0QXnj+vnQDSP08bYvIc8juLsO2Kw03CA==",
-  "version": "0.4.0"
+  "signature": "8nfJww9RMZTiCvNjw4RE0yqPNlVX0K7FsIZ3YaoPlsI1/XpE1ABn21iQwlgcbLp2LIH43YDFy21I8hwtSg/vDQ==",
+  "version": "0.5.0"
 }
