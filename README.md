@@ -2,10 +2,13 @@
 
 **Fix the tags, cover art, lyrics and file names of your ripped CDs and music library, in one click.**
 
-Orpheus is a GNOME app for Linux (and a Windows app) that finds your album on [MusicBrainz](https://musicbrainz.org),
+Orpheus is a native app for Linux (GTK 4 and libadwaita, GNOME style) and for Windows (Windows 11 look) that finds your album on [MusicBrainz](https://musicbrainz.org),
 shows you every change it is going to make, and only then writes clean tags, embeds the cover art and synced
 lyrics, adds ReplayGain, renames the files and files the album in your music folder. FLAC and M4A. It can also
 scan your whole library and line up what needs fixing.
+
+Since 0.5.0 Orpheus is written in Rust: one native program on each system, no Python, no Qt. Your settings and your
+saved library scans from 0.4.x carry over, and updates use the same signed feed as before.
 
 ![Orpheus welcome screen](screenshots/welcome.png)
 ![Review before anything is written](screenshots/review.png)
@@ -19,7 +22,7 @@ Go to the **[latest release](https://github.com/Collinnation/Orpheus/releases/la
 |---|---|---|
 | **Linux, any distribution** (recommended) | `io.github.Collinnation.Orpheus.flatpakref` | Open it. GNOME Software shows an **Install** button. Everything Orpheus needs is included. Updates come through *Software* like any other app. |
 | Linux, no internet during install | `Orpheus-<version>.flatpak` (one file) | Open it with *Software* or run `flatpak install Orpheus-*.flatpak`. It still needs the GNOME runtime (Flathub gives it automatically when online). |
-| **Debian 13, Ubuntu 25.04 or newer** | `orpheus_<version>_all.deb` | Open it with *Software*. It also adds the Orpheus update repository, so new versions arrive with your normal system updates. |
+| **Debian 13** (64-bit) | `orpheus_<version>_amd64.deb` | Open it with *Software*. It also adds the Orpheus update repository, so new versions arrive with your normal system updates. |
 | **Arch Linux, CachyOS, Manjaro** | Use the Flatpak, or the Arch repository below | |
 | **Windows 10 / 11** (64-bit) | `Orpheus-Setup-<version>-x64.exe` | Run it. Windows may say *"Windows protected your PC"*: click **More info → Run anyway** (see [Windows](#orpheus-for-windows) below). |
 
@@ -38,7 +41,7 @@ The repository holds Orpheus and a build of `rsgain` (ReplayGain). The signing k
 at <https://collinnation.github.io/Orpheus/FINGERPRINT>; compare it with the one in the Release notes before trusting it.
 </details>
 
-<details><summary>Debian / Ubuntu on the command line</summary>
+<details><summary>Debian on the command line</summary>
 
 ```bash
 sudo curl -fsSL https://collinnation.github.io/Orpheus/apt/orpheus-archive-keyring.gpg -o /usr/share/keyrings/orpheus-archive-keyring.gpg
@@ -47,13 +50,13 @@ sudo apt update && sudo apt install orpheus
 ```
 </details>
 
-**Minimum versions** (what was tested and what the dependencies need): Debian 13 "trixie", Ubuntu 25.04, Arch
-(current), any Flatpak-capable distribution; Windows 10 or newer. Orpheus needs libadwaita 1.7, which Debian 12 and
-Ubuntu 24.04 don't have: use the Flatpak there.
+**Minimum versions** (what was tested and what the dependencies need): Debian 13 "trixie", Arch (current), any
+Flatpak-capable distribution; Windows 10 or newer. The Linux app needs libadwaita 1.7, which Debian 12 and Ubuntu 24.04
+don't have: use the Flatpak there. The `.deb` and the Arch package are 64-bit (x86_64) builds.
 
 ## Orpheus for Windows
 
-Orpheus fixes the tags, cover art, lyrics, ReplayGain and file names of your ripped albums (FLAC and M4A) using MusicBrainz, and files each album as `Artist\Album\01 Title.flac`. It needs Windows 10 or 11 (64-bit). Everything it needs is in the setup: no Python, no extra downloads.
+Orpheus fixes the tags, cover art, lyrics, ReplayGain and file names of your ripped albums (FLAC and M4A) using MusicBrainz, and files each album as `Artist\Album\01 Title.flac`. It needs Windows 10 or 11 (64-bit). It is the same Rust program as on Linux, with a native Windows 11 look (egui). Everything it needs is in the setup: no extra downloads.
 
 ### Install
 
@@ -117,7 +120,7 @@ Every release has `SHA256SUMS` and `SHA256SUMS.asc` (GPG signature by the releas
 Orpheus is **free software**: GNU General Public License, version 3 or later. This repository holds only the
 downloads and update feeds; **the complete source code of every release is attached to it** as
 `orpheus-<version>-source.tar.gz` (with `LICENSE` and `THIRD-PARTY-NOTICES.md` inside), plus a signature.
-Software bundled in the downloads (FFmpeg, rsgain, Chromaprint, mutagen and others) and where to get their
+Software bundled in the downloads (FFmpeg, rsgain, Chromaprint and others) and the Rust crates Orpheus is built from (`THIRD-PARTY-CRATES.md`) and where to get their
 source is listed in `THIRD-PARTY-NOTICES.md`.
 
 Copyright (C) 2026 Collinnation and Orpheus contributors. This program comes with absolutely no warranty.
